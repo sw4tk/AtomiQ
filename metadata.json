@@ -1,0 +1,6 @@
+{
+  "name": "AtomiQ",
+  "description": "Dark-first editorial learning studio for CUET (UG) Science combining a syllabus-ordered learning feed, textbook-grade deep-dive lessons, +5/-1 CUET practice, and mistake revision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
